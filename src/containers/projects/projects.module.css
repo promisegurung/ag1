@@ -1,0 +1,80 @@
+.projectsContainer {
+  width: 90%;
+  margin: 10em auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.projectsContainer h2 {
+  text-decoration: underline;
+  margin-bottom: 2em;
+}
+.project {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.project > div {
+  width: 30%;
+  margin-bottom: 5em;
+}
+.project img {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+}
+
+.project h3 {
+  width: max-content;
+  background-color: rgb(245, 245, 245);
+}
+.project p {
+  margin-bottom: 1em;
+}
+.projectInfo {
+  margin: 1.5em auto 1.5em 0;
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.infoPanel > div {
+  display: flex;
+  flex-direction: column;
+}
+.topDivPanel {
+  margin-bottom: 1em;
+}
+.label {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+.controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.controls > span {
+  margin-left: 1em;
+  height: 50px;
+  width: 50px;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.control {
+  display: flex;
+  justify-content: space-between;
+}
+
+.projectImage {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+  background-image: url("../../assets/project.jpg");
+  background-size: cover;
+  background-position-x: center;
+}

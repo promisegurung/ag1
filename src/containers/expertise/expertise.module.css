@@ -1,0 +1,56 @@
+.expertiseContainer {
+  width: 90%;
+  margin: 10em auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.expertiseContainer h2 {
+  text-decoration: underline;
+  margin-bottom: 2em;
+}
+.threeExpertise {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.expertise {
+  width: 30%;
+  text-align: left;
+}
+/* .expertise img {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+} */
+.expertise h3 {
+  margin: 0.5em auto 0.2em auto;
+}
+.expertise p {
+  margin-bottom: 1em;
+}
+
+.residential {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+  background-image: url("../../assets//residential.jpg");
+  background-size: cover;
+  background-position-x: center;
+}
+.retail {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+  background-image: url("../../assets//retail.jpg");
+  background-size: cover;
+  background-position-x: center;
+}
+.commercial {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+  background-image: url("../../assets//commercial.jpg");
+  background-size: cover;
+  background-position-x: center;
+}

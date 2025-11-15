@@ -1,0 +1,41 @@
+.aboutContainer {
+  width: 90%;
+  margin: 10em auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+.aboutContainer h2 {
+  text-decoration: underline;
+  margin-bottom: 2em;
+}
+.about {
+  width: 95%;
+  margin: auto 0 auto auto;
+  display: flex;
+  justify-content: space-between;
+}
+.about > div {
+  width: 30%;
+}
+.teamImageDiv {
+  height: 350px;
+  width: 100%;
+  background-image: url("../../assets/team.jpg");
+  background-size: cover;
+  background-position-x: 40%;
+}
+.about h3 {
+  margin-top: 50px;
+  margin-bottom: 0.3em;
+}
+.about p {
+  margin-bottom: 1em;
+}
+.absoluteDiv {
+  max-height: 300px;
+  background-color: rgb(245, 245, 245);
+  width: 95%;
+  margin-bottom: 5em;
+}

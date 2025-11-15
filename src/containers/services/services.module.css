@@ -1,0 +1,49 @@
+.servicesContainer {
+  width: 90%;
+  margin: 10em auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.servicesContainer h2 {
+  text-decoration: underline;
+  margin-bottom: 2em;
+}
+.service {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.service > div {
+  width: 30%;
+  margin-bottom: 5em;
+}
+.service h3 {
+  margin-bottom: 0.3em;
+}
+.service p {
+  margin-bottom: 1em;
+}
+.managementImageDiv {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+  background-image: url("../../assets/management.jpg");
+  background-size: cover;
+}
+.constructionImageDiv {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+  background-image: url("../../assets/construction.jpg");
+  background-size: cover;
+  background-position-y: 40%;
+}
+.designImageDiv {
+  height: 350px;
+  width: 100%;
+  background-color: black;
+  background-image: url("../../assets/design.jpg");
+  background-size: cover;
+  background-position-x: 60%;
+}
